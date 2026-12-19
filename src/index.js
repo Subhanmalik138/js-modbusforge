@@ -7,4 +7,5 @@ module.exports = {
   ...require('./datastore'),
   ...require('./server'),
   ...require('./client'),
+  ...require('./config'),
 };
