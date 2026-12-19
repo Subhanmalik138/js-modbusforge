@@ -5,4 +5,5 @@ module.exports = {
   ...require('./crc16'),
   ...require('./typed'),
   ...require('./datastore'),
+  ...require('./server'),
 };
