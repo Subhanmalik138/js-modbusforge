@@ -6,4 +6,5 @@ module.exports = {
   ...require('./typed'),
   ...require('./datastore'),
   ...require('./server'),
+  ...require('./client'),
 };
